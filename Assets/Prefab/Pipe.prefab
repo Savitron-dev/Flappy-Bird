@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 6749926499623626871}
   m_Layer: 0
   m_Name: Top_Pipe
-  m_TagString: Obstacle
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -151,9 +151,10 @@ GameObject:
   - component: {fileID: 8225017402535416665}
   - component: {fileID: 81652228914098794}
   - component: {fileID: 7837973243666731927}
+  - component: {fileID: 5073423533386668509}
   m_Layer: 0
   m_Name: Score_Zone
-  m_TagString: Untagged
+  m_TagString: GapCenter
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -292,6 +293,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Score_Trigger
   scoreManager: {fileID: 0}
+--- !u!114 &5073423533386668509
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2335607164547944747}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b2170f161bd3cc40a1b4d3082958c35, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Menu_Obstacle_Gap
 --- !u!1 &3274901421001627484
 GameObject:
   m_ObjectHideFlags: 0
@@ -458,7 +471,7 @@ Transform:
   m_GameObject: {fileID: 4301856538023416677}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 4.4, y: 6.7, z: 0}
+  m_LocalPosition: {x: 4.4, y: 8.89, z: 0}
   m_LocalScale: {x: 1, y: 2.2415912, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:

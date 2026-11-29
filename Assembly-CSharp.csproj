@@ -58,11 +58,14 @@
     <Compile Include="Assets\Script\Bird\Bird_Input.cs" />
     <Compile Include="Assets\Script\Collision\Score_Manager.cs" />
     <Compile Include="Assets\Script\Background\Background_Spawner.cs" />
+    <Compile Include="Assets\Script\Obstacles\Menu_Obstacle_Gap.cs" />
     <Compile Include="Assets\Script\UI_Manager\Button_Manager.cs" />
+    <Compile Include="Assets\Script\Audio_Manager.cs" />
     <Compile Include="Assets\Script\Collision\Score_Trigger.cs" />
     <Compile Include="Assets\Script\Obstacles\Obstacle_Movement.cs" />
     <Compile Include="Assets\Script\MainMenu\MainMenu_Button_Manager.cs" />
     <Compile Include="Assets\Script\Collision\Collision_Detector.cs" />
+    <Compile Include="Assets\Script\Bird\Bird_AI.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />
