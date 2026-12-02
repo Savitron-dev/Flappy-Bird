@@ -23,6 +23,7 @@
 *.mdb
 *.opendb
 *.VC.db
+*.apk
 
 # [IDE Caches & Configs]
 .vs/
