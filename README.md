@@ -22,9 +22,9 @@ A faithful recreation of the classic **Flappy Bird** arcade game, built with **U
 
 > *Add your gameplay screenshots or GIFs here!*
 
-| Start Screen | Gameplay | Game Over |
-| :---: | :---: | :---: |
-| ![Start Screen](Assets/Screenshots/Main_Menu.jpg) | ![Gameplay](Assets/Screenshots/Gameplay.jpg) ![Gameplay](Assets/Screenshots/GameState_Ready.jpg) | ![Game Over](Assets/Screenshots/Game_UI.jpg) |
+| Start Screen | GameplayReady | Gameplay | Game Over |
+| :---: | :---: | :---: | :---: |
+| ![Start Screen](Assets/Screenshots/Main_Menu.jpg) | ![GameplayReady](Assets/Screenshots/GameState_Ready.jpg) | ![Gameplay](Assets/Screenshots/Gameplay.jpg) | ![Game Over](Assets/Screenshots/Game_UI.jpg) |
 
 ---
 
